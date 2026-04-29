@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Signal Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="traffic_light">
+    <h1><sapn class="red">Traffic</sapn> <span class="yell">Signal</span> <span class="green">Checker</span></h1>
+    <label>Enter a Traffic signal to get the action:</label>
+    <div class="div">
+   <div class="input"><input type="text" id="colorChecker" autocomplete="off"></div>    
+    <button onclick="signalChecker()">Check</button></div>
+    <p class="para">Enter: <span class="red">Red</span> , <span class="yell">Yellow</span> or <span class="green">Green</span> </p>
+    </div>
+    <div class="signal">
+    <div id="redLight" class="light"></div>
+    <div id="yellowLight" class="light"></div>
+    <div id="greenLight" class="light"></div>
+</div>
+<div class="any">
+   <div class="card">
+    <p id="message"></p>
+   </div> <button onclick="resetSignal()" class="resetBtn">Reset</button></div>
+  
+    <script src="./script.js"></script>
+</body>
+</html> 
